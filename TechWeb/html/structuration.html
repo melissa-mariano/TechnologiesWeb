@@ -3,28 +3,74 @@
 
 <head>
   <meta charset="utf-8">
-  <title>Structuration - TD 1</title>
+  <title>Introduction à HTML - Structuration</title>
 </head>
 
 <body>
   <p><a href="index.html">Retour aux exercices du TD</a></p>
 
-  <h1>Structuration</h1>
+  <h1>introduction à html</h1>
 
-  <!-- Cole e adapte aqui o conteúdo do arquivo text.pdf usando as tags do curso -->
+  <h2>définition</h2>
   <p>
-    Exemplo de definição com <dfn>termo definido</dfn> e destaque com <strong>texto em negrito</strong>.
+    <strong>HTML</strong> est défini par le consortium <a href="http://www.w3.org">W3C</a>.
+  </p>
+  <p>
+    <dfn>HTML</dfn> est un acronyme pour <strong>Hyper Text Markup Language</strong>. 
+    HTML est un dérivé de <dfn>SGML</dfn> (<strong>Standard Generalized Markup Language</strong>) 
+    qui est un métalangage qui permet de définir des langages basés sur des balises. 
+    En fait, dès la version 2 de HTML, tout a été fait pour que HTML soit "compatible" avec SGML. 
+    Pour information, <dfn>XML</dfn> est une version simplifiée de SGML.
   </p>
 
+  <h2>caractères spéciaux</h2>
+  <p>
+    Les caractères spéciaux d'une URL doivent être codés selon leur code ascii (en hexa), 
+    notamment un espace par %20, % par %25, etc.
+  </p>
+  <p>
+    Une <dfn>URL</dfn> est une <dfn>URI</dfn> (<strong>Uniform Resource Identifier</strong>) qui, 
+    en plus d'identifier une ressource (ce que fait une URI), précise le moyen pour la manipuler.
+  </p>
+  <p>
+    Ainsi, un document (html) est disponible sur le réseau via une URL. Il est demandé et envoyé 
+    à une application cliente grâce au protocole http. Il ne reste plus qu'à l'application cliente 
+    (le navigateur) à interpréter le document. Ceci se fait par recherche de caractères particuliers : 
+    <code>&lt;</code> qui ouvre un "tag", les <code>&amp;</code> qui commencent les caractères spéciaux : 
+    "<code>&amp;#code ascii;</code>". Parmis les caractères spéciaux, il y a :
+  </p>
+
+  <ul>
+    <li><code>&amp;amp;</code> / &amp;;</li>
+    <li><code>&amp;lt;</code> / &lt;;</li>
+    <li><code>&amp;gt;</code> / &gt;;</li>
+    <li><code>&amp;eacute;</code> / &eacute;</li>
+  </ul>
+
+  <p>
+    note : les caractères s'obtiennent par la <code>&amp;+lettre+accent;</code> les accents étant 
+    <em>acute, grave, circ, cedil, tilde</em> et aussi les ligatures avec <em>lig</em>, 
+    e.g. <code>&amp;aelig;</code> / &aelig;).
+  </p>
+  <p>
+    La <a href="http://www.w3.org/TR/html4/sgml/entities.html">liste des caractères spéciaux</a> 
+    est disponible sur le site du <a href="http://www.w3.org">W3C</a>.
+  </p>
+
+  <p>l'image lien suivante s'obient avec le code suivant :</p>
+
   <pre>
-Exemplo de bloco pré-formatado
-  com espaços e quebras de linha preservados.
+&lt;p&gt;
+  &lt;a href="http://validator.w3.org/check?uri=referer"&gt;
+    &lt;img src="http://www.w3.org/Icons/valid-xhtml11" alt="Valid XHTML 1.1" height="31" width="88" /&gt;
+  &lt;/a&gt;
+&lt;/p&gt;
   </pre>
 
   <p>
-    Liens demandés :
-    <a href="http://www.w3.org">W3C</a> |
-    <a href="http://www.w3.org/TR/html4/sgml/entities.html">listes des caractères spéciaux</a>
+    <a href="http://validator.w3.org/check?uri=referer">
+      <img src="http://www.w3.org/Icons/valid-xhtml11" alt="Valid XHTML 1.1" height="31" width="88">
+    </a>
   </p>
 </body>
 
